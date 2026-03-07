@@ -1,5 +1,12 @@
 # 👋 Hi, I'm Burutolu Dauemi Roy
+## 🧰 Tools & Technologies
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
+![MATLAB](https://img.shields.io/badge/MATLAB-orange?style=for-the-badge)
 🎓 MSc Student in Sustainable Energy Futures at ECE Paris  
 ⚡ Background in Mechanical Engineering  
 🌍 Passionate about Renewable Energy, Energy Systems Modelling, and Data-Driven Sustainability
