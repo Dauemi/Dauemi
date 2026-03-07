@@ -1,10 +1,79 @@
-- 👋 Hi, I’m @Dauemi
-- 👀 I’m interested in ... leaning how to code 
-- 🌱 I’m currently learning about  website developing
-- 💞️ I’m looking to collaborate on open source project
-- 📫 How to reach me via email burutoluroy@gmail.com
+# 👋 Hi, I'm Burutolu Dauemi Roy
 
-<!---
-Dauemi/Dauemi is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+🎓 MSc Student in Sustainable Energy Futures at ECE Paris  
+⚡ Background in Mechanical Engineering  
+🌍 Passionate about Renewable Energy, Energy Systems Modelling, and Data-Driven Sustainability
+
+---
+
+## 🚀 About Me
+
+I am a Sustainable Energy Futures master's student with strong foundations in **statistics, energy systems modelling, and time-series forecasting**. My work focuses on using **Python and data analysis to understand energy systems, renewable integration, and emissions trends**.
+
+I am particularly interested in:
+
+- Renewable energy systems
+- Energy data analytics
+- Microgrid and hybrid system modelling
+- Power system resilience
+- Energy forecasting and optimisation
+
+---
+
+## 🛠 Technical Skills
+
+**Programming**
+- Python (pandas, NumPy, Matplotlib, GeoPandas)
+
+**Energy Modelling**
+- HOMER Pro
+- PVsyst
+
+**Data Analysis**
+- Time-series forecasting (ARIMA)
+- Statistical analysis
+- Data visualisation
+
+**Tools**
+- Git & GitHub
+- MATLAB
+
+---
+
+## 📊 Projects
+
+### 🔹 Inverter Cyber-Attack Simulation
+Python-based simulation framework for analysing the impact of cyber-attacks on inverter-controlled renewable energy systems and evaluating system stability under disturbance scenarios.
+
+### 🔹 Hybrid Renewable Energy Microgrid Modelling
+Designed and optimised a solar-battery hybrid microgrid using HOMER Pro and analysed hourly generation and load time-series data to determine optimal system sizing.
+
+### 🔹 Energy Data Analysis & Visualisation
+Processed and analysed structured datasets using Python (pandas and NumPy) and performed exploratory data analysis and visualisation using Matplotlib.
+
+---
+
+## 🌱 Current Interests
+
+- Renewable energy integration
+- Energy system optimisation
+- Carbon emissions modelling
+- Energy forecasting using Python
+
+---
+
+## 🤝 Let's Collaborate
+
+I'm open to collaborating on projects related to:
+
+- Renewable energy systems
+- Energy data analysis
+- Sustainability and climate data
+- Python for energy modelling
+
+---
+
+## 📫 Contact Me
+
+📧 Email: burutoluroy@gmail.com  
+🔗 GitHub: https://github.com/Dauemi
