@@ -82,5 +82,9 @@ I'm open to collaborating on projects related to:
 
 ## 📫 Contact Me
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/dauemi-roy-burutolu)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Dauemi-black?style=for-the-badge&logo=github)](https://github.com/Dauemi)
+
 📧 Email: burutoluroy@gmail.com  
 🔗 GitHub: https://github.com/Dauemi
