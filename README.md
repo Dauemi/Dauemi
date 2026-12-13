@@ -22,3 +22,5 @@ Python (pandas, scikit-learn, TensorFlow, pandapower, Pyomo, GeoPandas) · HOMER
 English (fluent) · French (B2 professional)
 
 📍 Paris, France · Open to Europe / remote
+
+**Energy FDE direction:** forward-deployed AI for utilities, oil & gas and BESS operators — Atlas is the proof of work.
